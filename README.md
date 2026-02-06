@@ -2,6 +2,20 @@
 
 A modern, extensible React application for managing user data with full CRUD (Create, Read, Update, Delete) functionality. Built with TypeScript, TailwindCSS, and a schema-driven architecture for easy extensibility.
 
+## ⚠️ IMPORTANT: Deployment & Testing
+
+**🌐 Deployed Version**: The live deployment on Netlify showcases the **UI/UX and frontend code quality**.
+
+**🔧 Full CRUD Functionality**: To test the complete CRUD operations (Create, Read, Update, Delete), please run the application **locally** following the installation instructions below.
+
+**Why?** The application uses JSON Server as a mock API running on `localhost:3001`, which works perfectly for local development but cannot be accessed from the deployed version. This is the standard approach for test tasks using mock APIs.
+
+**For Evaluators**: 
+- **Deployed Link**: View the responsive UI, design, and component structure
+- **Local Setup**: Clone the repo and run locally to test full CRUD functionality with the mock API
+
+---
+
 ## 🚀 Features
 
 - ✅ **Full CRUD Operations**: Create, Read, Update, and Delete users
@@ -18,7 +32,9 @@ A modern, extensible React application for managing user data with full CRUD (Cr
 - Node.js 18 or higher
 - npm or yarn
 
-## 🛠️ Installation
+## 🛠️ Installation & Running Locally
+
+**To experience the full CRUD functionality, follow these steps:**
 
 1. **Clone the repository**
    ```bash
@@ -31,17 +47,21 @@ A modern, extensible React application for managing user data with full CRUD (Cr
    npm install
    ```
 
-3. **Start the JSON Server (Mock API)**
+3. **Start the JSON Server (Mock API)** - Terminal 1
    ```bash
    npm run server
    ```
-   The API will be available at `http://localhost:3001`
+   ✅ The API will be available at `http://localhost:3001`
 
-4. **Start the development server** (in a new terminal)
+4. **Start the development server** - Terminal 2 (new terminal)
    ```bash
    npm run dev
    ```
-   The app will be available at `http://localhost:5173`
+   ✅ The app will be available at `http://localhost:5173`
+
+5. **Open your browser** and navigate to `http://localhost:5173`
+
+Now you can test all CRUD operations with the mock API!
 
 ## 📁 Project Structure
 
@@ -199,40 +219,51 @@ The built files will be in the `dist` directory.
 
 ## 🚀 Deployment
 
-### Option 1: Netlify
+### Deployed on Netlify
 
-1. Push your code to GitHub
-2. Connect your repository to Netlify
-3. Set build settings:
-   - Build command: `npm run build`
-   - Publish directory: `dist`
-4. Deploy!
+- **Build command**: `npm run build`
+- **Publish directory**: `dist`
 
-### Option 2: Vercel
+### Other Options
 
+**Vercel**:
 1. Install Vercel CLI: `npm i -g vercel`
 2. Run: `vercel`
 3. Follow the prompts
 
-### Option 3: GitHub Pages
-
+**GitHub Pages**:
 1. Update `vite.config.ts` with base URL
 2. Build: `npm run build`
 3. Deploy `dist` folder to gh-pages branch
 
-**Note**: For production, replace JSON Server with a real backend API (Node.js, Python, etc.)
+**Note**: The deployed version connects to `localhost:3001` for the API, which only works when running locally. For a production deployment with a real backend, you would need to:
+- Deploy the backend API to a service like Render, Railway, or Heroku
+- Update `src/services/api.ts` with the production API URL
+- Or implement serverless functions (e.g., Netlify Functions)
 
 ## 🧪 Testing the Application
 
+### Local Testing (Full CRUD)
+
 1. **Start both servers**:
-   - Terminal 1: `npm run server` (JSON Server)
-   - Terminal 2: `npm run dev` (Vite Dev Server)
+   - Terminal 1: `npm run server` (JSON Server on port 3001)
+   - Terminal 2: `npm run dev` (Vite Dev Server on port 5173)
 
 2. **Test CRUD Operations**:
-   - Click "Add User" to create a new user
-   - Click "Edit" on any user card to modify
-   - Click "Delete" to remove a user (with confirmation)
-   - Check form validation by entering invalid data
+   - ✅ **Create**: Click "Add User" → Fill form → Save
+   - ✅ **Read**: View all users in the card grid
+   - ✅ **Update**: Click "Edit" on any card → Modify → Save
+   - ✅ **Delete**: Click "Delete" → Confirm deletion
+   - ✅ **Validation**: Try entering invalid data (empty fields, wrong email format, etc.)
+
+### Deployed Version Testing (UI/UX)
+
+The deployed version demonstrates:
+- ✅ Responsive design across devices
+- ✅ Component structure and UI/UX
+- ✅ Form layouts and validation messages
+- ✅ Loading states and modals
+- ✅ Overall code quality and architecture
 
 ## 📝 Key Technologies
 
@@ -253,6 +284,7 @@ The built files will be in the `dist` directory.
 - Modal dialogs for forms and confirmations
 - Hover effects and smooth transitions
 - Form validation with real-time feedback
+- Clean, modern interface
 
 ## 🔍 Code Quality
 
@@ -262,11 +294,21 @@ The built files will be in the `dist` directory.
 - Comprehensive comments
 - Separation of concerns
 - DRY (Don't Repeat Yourself) principles
+- Proper error handling
+- Custom hooks for reusability
 
-## 📧 Contact
+## 📧 Submission Details
 
-For questions or feedback about this project, please contact the development team.
+This application was created as a test task to demonstrate:
+- ✅ React development skills
+- ✅ TypeScript proficiency
+- ✅ API integration (with mock backend)
+- ✅ Form validation and error handling
+- ✅ Responsive UI/UX design
+- ✅ Code organization and architecture
+- ✅ Extensibility (schema-driven design)
 
 ---
 
-**Note**: This application is designed as a test task to demonstrate React development skills, API integration, and architectural thinking with a focus on extensibility and code quality.
+**Developed as a test task for [Company Name]**  
+**Contact**: dsvreact@gmail.com
