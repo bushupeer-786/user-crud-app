@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useUsers } from './hooks/useUsers';
 import type { User, UserFormData } from './schemas/userSchema';
 import { UserCard } from './components/UserCard';
